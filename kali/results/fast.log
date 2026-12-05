@@ -1,0 +1,10 @@
+12/05/2026-00:28:13.813006  [**] [1:1000001:2] CAMPUS Unauthorized Student Access Attempt [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.10.10:53068 -> 192.168.30.10:80
+12/05/2026-00:28:13.813064  [**] [1:1000001:2] CAMPUS Unauthorized Student Access Attempt [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.10.10:36780 -> 192.168.30.10:22
+12/05/2026-00:28:15.815597  [**] [1:1000001:2] CAMPUS Unauthorized Student Access Attempt [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.10.10:53078 -> 192.168.30.10:80
+12/05/2026-00:28:15.815511  [**] [1:1000001:2] CAMPUS Unauthorized Student Access Attempt [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.10.10:36792 -> 192.168.30.10:22
+12/05/2026-00:29:04.015928  [**] [1:1000001:2] CAMPUS Unauthorized Student Access Attempt [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.10.10:51312 -> 192.168.30.10:80
+12/05/2026-00:29:04.016008  [**] [1:1000001:2] CAMPUS Unauthorized Student Access Attempt [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.10.10:55944 -> 192.168.30.10:22
+12/05/2026-00:29:05.002511  [**] [1:1000001:2] CAMPUS Unauthorized Student Access Attempt [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.10.10:51312 -> 192.168.30.10:80
+12/05/2026-00:29:05.002467  [**] [1:1000001:2] CAMPUS Unauthorized Student Access Attempt [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.10.10:55944 -> 192.168.30.10:22
+12/05/2026-00:29:06.019887  [**] [1:1000001:2] CAMPUS Unauthorized Student Access Attempt [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.10.10:55946 -> 192.168.30.10:22
+12/05/2026-00:29:06.020021  [**] [1:1000001:2] CAMPUS Unauthorized Student Access Attempt [**] [Classification: (null)] [Priority: 3] {TCP} 192.168.10.10:51326 -> 192.168.30.10:80
